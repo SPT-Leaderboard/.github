@@ -14,9 +14,6 @@ The main mod that handles data that is being sent to leaderboard along with othe
 ### [Server Mod](https://github.com/SPT-Leaderboard/Server-CSharp) 
 Server mod serves a way of communication between client and server, along with responsibility of item withdrawal or trader messages
 
-### [3.11 Server Mod](https://github.com/SPT-Leaderboard/Server)
-Server mod (old) for SPT 3.11
-
 ### [Website](https://github.com/SPT-Leaderboard/Website)
 Open source of our web interface with all the features presented - no obfuscation for its files is used. Just for you!
 
@@ -42,18 +39,16 @@ Open source of our web interface with all the features presented - no obfuscatio
 ## Compatible+* With
 - Fika Project
 - Stattrack Mod
-- Realism Mod
 - WTT Armory
 - Pause Mod
 - ODT's Item Info
-- PTT (Path To Tarkov)
 - And many, many other mods...
 
-`* - Oficially supported by the mod developers`
+`* - Oficially supported by the SPTLB Team`
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project was licensed under the MIT License, as of 12/18/2026 will go under **All Rights Reserved**. - see the [LICENSE](LICENSE) file for details.
 
 ## Links
 
